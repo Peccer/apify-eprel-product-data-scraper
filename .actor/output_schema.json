@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EPREL Product Energy Label Scraper output",
+  "description": "Energy efficiency product records from the EU EPREL database, stored in the default dataset.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Products",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
